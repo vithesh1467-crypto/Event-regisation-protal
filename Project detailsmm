@@ -1,0 +1,49 @@
+PROJECT TITLE
+
+Smart Event Registration and Management Portal
+
+1. Problem Statement
+
+Many educational institutions and organizations still use manual methods for event registration and participant management. This leads to data redundancy, registration errors, time-consuming processes, and difficulty in tracking participants. A centralized web-based system is required to streamline event registration, attendance management, and event monitoring.
+
+2. Project Objectives
+
+- To develop an online event registration platform.
+- To simplify the event enrollment process for participants.
+- To provide an efficient system for managing event details.
+- To automate participant tracking and attendance management.
+- To generate reports and analytics for organizers.
+- To improve communication between organizers and participants.
+
+3. Module List
+
+1. User Registration and Login Module
+2. Event Creation and Management Module
+3. Event Registration Module
+4. Participant Management Module
+5. Attendance Tracking Module
+6. Notification and Reminder Module
+7. Report Generation Module
+8. Admin Dashboard Module
+
+4. Technologies Used
+
+Frontend
+
+HTML, CSS, JavaScript, Bootstrap
+
+Backend
+
+Python (Flask/Django) or Node.js
+
+Database
+
+MySQL
+
+Additional Tools
+
+GitHub, VS Code, Postman
+
+5. Expected Outcome
+
+The proposed system will provide a user-friendly platform for managing events efficiently. It will reduce manual work, improve registration accuracy, provide real-time participant information, and help organizers manage events effectively through automated reports and notifications.
